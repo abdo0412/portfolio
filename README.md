@@ -1,5 +1,7 @@
 # Abdallah Bengriche — Portfolio
 
+Live at **[https://abdo0412.cv](https://abdo0412.cv)** (deployed on Vercel, backed by [github.com/abdo0412/portfolio](https://github.com/abdo0412/portfolio)).
+
 Static, zero-build portfolio highlighting backend & AI engineering projects pulled directly from [github.com/abdo0412](https://github.com/abdo0412).
 
 ## Files

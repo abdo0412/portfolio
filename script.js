@@ -1,5 +1,5 @@
 (() => {
-  const EMAIL = 'abdallahbengriche@gmail.com';
+  const EMAIL = 'abdo@abdo0412.cv';
   const root = document.documentElement;
 
   // Theme Toggle (Dark / Light with localStorage persistence)
